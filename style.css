@@ -1,0 +1,204 @@
+body{
+  margin:0;
+  padding:0;
+  font-family: Arial;
+  background: linear-gradient(45deg,#ff9a9e,#fad0c4,#fbc2eb,#a18cd1);
+  overflow-x:hidden;
+  color:white;
+  text-align:center;
+}
+
+.container{
+  padding:20px;
+}
+
+h1{
+  font-size:50px;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+  from{
+    text-shadow:0 0 10px white;
+  }
+  to{
+    text-shadow:0 0 30px pink;
+  }
+}
+
+.girl-img{
+  width:250px;
+  height:250px;
+  border-radius:50%;
+  border:8px solid white;
+  object-fit:cover;
+  box-shadow:0 0 30px pink;
+  margin-top:20px;
+}
+
+.love-text{
+  font-size:24px;
+  margin-top:20px;
+}
+
+button{
+  background:pink;
+  color:white;
+  border:none;
+  padding:15px 25px;
+  border-radius:30px;
+  margin:10px;
+  font-size:18px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:red;
+  transform:scale(1.1);
+}
+
+.question{
+  background:rgba(255,255,255,0.2);
+  padding:20px;
+  margin:20px;
+  border-radius:20px;
+}
+
+.hidden{
+  display:none;
+}
+
+.final-message{
+  margin-top:50px;
+  background:rgba(255,255,255,0.2);
+  padding:30px;
+  border-radius:30px;
+}
+
+#heart{
+  font-size:50px;
+  position:relative;
+  cursor:pointer;
+  margin-top:20px;
+}
+
+.game-box{
+  margin-top:40px;
+  padding:20px;
+}
+
+.hearts::before{
+  content:"💖 💕 ❤️ 💘 💝";
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  font-size:30px;
+  animation: fall 10s linear infinite;
+}
+
+@keyframes fall{
+  0%{
+    transform:translateY(-100px);
+  }
+  100%{
+    transform:translateY(100vh);
+  }
+}
+/* Roses Animation */
+
+.roses{
+  position:fixed;
+  top:0;
+  width:100%;
+  font-size:35px;
+  animation: rosesFall 10s linear infinite;
+  pointer-events:none;
+}
+
+@keyframes rosesFall{
+  0%{
+    transform:translateY(-100px);
+  }
+  100%{
+    transform:translateY(100vh);
+  }
+}
+
+/* Love Letter */
+
+.letter{
+  background:white;
+  color:#ff1493;
+  padding:30px;
+  border-radius:20px;
+  width:80%;
+  margin:auto;
+  margin-top:20px;
+  box-shadow:0 0 20px pink;
+}
+
+/* Gallery */
+
+.gallery{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.gallery img{
+  width:200px;
+  height:200px;
+  object-fit:cover;
+  border-radius:20px;
+  border:5px solid white;
+  transition:0.5s;
+}
+
+.gallery img:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 20px pink;
+}
+
+/* Countdown */
+
+#countdown{
+  font-size:35px;
+  margin:20px;
+  color:white;
+}
+
+/* Love Game */
+
+.love-game{
+  margin-top:40px;
+}
+
+#noBtn{
+  position:relative;
+}
+
+/* Teddy Bears */
+
+.teddies{
+  font-size:50px;
+  margin-top:20px;
+  animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+  0%,100%{
+    transform:translateY(0);
+  }
+
+  50%{
+    transform:translateY(-20px);
+  }
+}
+
+.love-btn{
+  margin-top:20px;
+}

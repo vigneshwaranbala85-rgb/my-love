@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday My Love ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="hearts"></div>
+
+  <div class="container">
+
+    <h1>🎂 Happy Birthday My Love ❤️</h1>
+
+    <img src="girl.jpg" alt="My Girl" class="girl-img">
+
+    <h2>My Girl 🌍❤️</h2>
+
+    <p class="love-text">
+      You are my happiness 🥰<br>
+      My world 🌍<br>
+      My heart ❤️<br>
+      My queen 👑<br>
+      My everything 💖
+    </p>
+
+    <button onclick="startQuestions()">💌 Start Love Questions 💌</button>
+
+    <div id="questionsBox" class="hidden">
+      <h2>💕 Cute Love Questions 💕</h2>
+
+      <div class="question">
+        <p>1️⃣ Who is the most beautiful girl in the world? 😍</p>
+        <button onclick="answer('ME ❤️')">ME ❤️</button>
+      </div>
+
+      <div class="question">
+        <p>2️⃣ Who owns my heart? 💖</p>
+        <button onclick="answer('ME ❤️')">ME ❤️</button>
+      </div>
+
+      <div class="question">
+        <p>3️⃣ How much do I love you? 🥺</p>
+        <button onclick="answer('INFINITE ❤️')">INFINITE ❤️</button>
+      </div>
+
+      <div class="question">
+        <p>4️⃣ Who makes my life colorful? 🌈</p>
+        <button onclick="answer('ME 😘')">ME 😘</button>
+      </div>
+
+      <div class="question">
+        <p>5️⃣ Who is my future wife? 💍</p>
+        <button onclick="answer('ME 💕')">ME💕</button>
+      </div>
+
+      <div class="question">
+        <p>6️⃣ Who gives me cute smiles every day? 😊</p>
+        <button onclick="answer('ME❤️')">ME❤️</button>
+      </div>
+
+      <div class="question">
+        <p>7️⃣ Who is my lucky star? ⭐</p>
+        <button onclick="answer('ME 🌟')">ME 🌟</button>
+      </div>
+
+      <div class="question">
+        <p>8️⃣ Who is my play school papa? 🍫</p>
+        <button onclick="answer('ME ❤️')">ME❤️</button>
+      </div>
+
+      <div class="question">
+        <p>9️⃣ Who is always in my mind? 🧠💖</p>
+        <button onclick="answer('ONLY ME 😍')">ONLY ME 😍</button>
+      </div>
+
+      <div class="question">
+        <p>🔟 Who is my happiness forever? 🥺❤️</p>
+        <button onclick="answer('ME🌍')">ME 🌍</button>
+      </div>
+
+      <div class="question">
+        <p>1️⃣1️⃣ Who is my cutest teddy bear? 🧸</p>
+        <button onclick="answer('ME 🥰')">ME 🥰</button>
+      </div>
+
+      <div class="question">
+        <p>1️⃣2️⃣ Will you love me forever? 💞</p>
+        <button onclick="answer('YES FOREVER ❤️')">YES FOREVER ❤️</button>
+      </div>
+
+    </div>
+
+    <div class="game-box">
+      <h2>🎮 Catch The Hearts Game ❤️</h2>
+      <p>Click the moving heart 💖</p>
+
+      <div id="heart">💖</div>
+
+      <h3>Score: <span id="score">100</span></h3>
+    </div>
+
+    <div class="final-message">
+      <h1>🎉 Happy Birthday 🎉</h1>
+
+      <p>
+        Happy Birthday My Girl ❤️<br><br>
+
+        You are my world 🌍<br>
+        My heart ❤️<br>
+        My happiness 😊<br>
+        My future 💍<br>
+        My everything 💖<br><br>
+
+        I love you forever and ever 🥺❤️<br>
+        Stay happy always my beautiful queen 👑🌸
+      </p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- Romantic Music -->
+<audio autoplay loop>
+  <source src="love.mp3" type="audio/mp3">
+</audio>
+
+<!-- Falling Roses -->
+<div class="roses">
+  🌹 🌸 🌹 🌸 🌹 🌸 🌹
+</div>
+
+<!-- Secret Love Letter -->
+<button onclick="openLetter()" class="love-btn">
+  💌 Open Secret Love Letter 💌
+</button>
+
+<div id="letterBox" class="letter hidden">
+  <h2>💖 My Love Letter 💖</h2>
+
+  <p>
+    My Baby ❤️<br><br>
+
+    You are the best gift in my life 🥺💖<br>
+    Every moment with you is magical ✨<br>
+    Your smile makes my heart happy 😊<br><br>
+
+    I promise to love you forever 💍❤️<br>
+    Happy Birthday My Queen 👑🌸
+  </p>
+
+  <button onclick="closeLetter()">Close 💕</button>
+</div>
+
+<!-- Photo Gallery -->
+<h2>📸 Our Cute Memories 📸</h2>
+
+<div class="gallery">
+  <img src="pic1.jpg">
+  <img src="pic2.jpg">
+  <img src="pic3.jpg">
+</div>
+
+
+
+<!-- Love Game -->
+<div class="love-game">
+  <h2>❤️ Do You Love Me? ❤️</h2>
+
+  <button onclick="yesLove()">YES 😘</button>
+
+  <button id="noBtn" onmouseover="moveButton()">
+    NO 😜
+  </button>
+</div>
+
+<!-- Teddy Bears -->
+<h2>🧸 Cute Teddy Bears 🧸</h2>
+
+<div class="teddies">
+  🧸 💖 🧸 💕 🧸 ❤️ 🧸
+</div>
